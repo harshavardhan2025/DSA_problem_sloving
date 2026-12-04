@@ -41,6 +41,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
 |  |
@@ -85,4 +86,12 @@
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1357-apply-discount-every-n-orders) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
