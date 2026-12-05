@@ -28,10 +28,10 @@ public:
                 head = head->next;
             }
         }
-        if(s->next!=NULL){
-            s->next=NULL;
-        }
-        //s->next=NULL;
+        // if(s->next!=NULL){
+        //     s->next=NULL;
+        // }
+        s->next=NULL;
         return p->next;
 
     }
