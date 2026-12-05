@@ -73,6 +73,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0005-longest-palindromic-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -105,4 +106,12 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0206-reverse-linked-list) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
