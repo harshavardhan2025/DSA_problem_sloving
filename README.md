@@ -38,6 +38,7 @@
 | [0005-longest-palindromic-substring](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0086-partition-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3884-first-matching-character-from-both-ends) |
@@ -95,6 +96,7 @@
 | [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0086-partition-list) |
 ## Recursion
