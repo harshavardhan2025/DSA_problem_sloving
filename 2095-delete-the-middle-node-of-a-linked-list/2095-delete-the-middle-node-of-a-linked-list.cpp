@@ -21,8 +21,9 @@ public:
             fast=fast->next->next;
         }
 
-       
+        ListNode* mid = slow->next;
         slow->next = slow->next->next;
+        delete mid;
         return head;
     }
 };
