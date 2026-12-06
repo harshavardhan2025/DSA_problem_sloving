@@ -42,6 +42,7 @@
 | [0086-partition-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0086-partition-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
@@ -104,6 +105,7 @@
 | [0206-reverse-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0328-odd-even-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -112,6 +114,7 @@
 ## Stack
 |  |
 | ------- |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
