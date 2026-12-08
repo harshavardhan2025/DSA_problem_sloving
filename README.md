@@ -52,6 +52,7 @@
 | [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
+| [1922-count-good-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1922-count-good-numbers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
 |  |
@@ -122,6 +123,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0206-reverse-linked-list) |
+| [1922-count-good-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1922-count-good-numbers) |
 ## Stack
 |  |
 | ------- |
