@@ -27,6 +27,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1357-apply-discount-every-n-orders) |
 ## Sorting
 |  |
@@ -49,6 +50,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
 |  |
@@ -148,4 +150,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2256-minimum-average-difference) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
