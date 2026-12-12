@@ -12,6 +12,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
 |  |
@@ -36,6 +37,7 @@
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -56,6 +58,7 @@
 | [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1922-count-good-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1922-count-good-numbers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
 |  |
@@ -154,6 +157,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
