@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0198-house-robber](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0213-house-robber-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0746-min-cost-climbing-stairs) |
 | [1267-count-servers-that-communicate](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1267-count-servers-that-communicate) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1357-apply-discount-every-n-orders) |
@@ -110,6 +111,7 @@
 | [0005-longest-palindromic-substring](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1137-n-th-tribonacci-number) |
