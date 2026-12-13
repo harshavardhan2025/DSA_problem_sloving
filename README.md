@@ -55,6 +55,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0007-reverse-integer) |
+| [0070-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0070-climbing-stairs) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1922-count-good-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1922-count-good-numbers) |
@@ -103,6 +104,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0070-climbing-stairs) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Manacher
 |  |
@@ -171,4 +173,8 @@
 |  |
 | ------- |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
