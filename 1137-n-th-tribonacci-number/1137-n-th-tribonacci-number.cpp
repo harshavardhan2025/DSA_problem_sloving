@@ -1,10 +1,10 @@
 class Solution {
 public:
     int tribonacci(int n) {
-        if(n<=1){
+        if(n<=0){
             return n;
         }
-        if(n==2){
+        if(n<=2){
             return 1;
         }
         int prev1 = 0;
