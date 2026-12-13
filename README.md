@@ -90,6 +90,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0005-longest-palindromic-substring) |
+| [1844-replace-all-digits-with-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3561-resulting-string-after-adjacent-removals) |
