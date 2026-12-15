@@ -194,4 +194,8 @@
 | [0070-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1137-n-th-tribonacci-number) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
