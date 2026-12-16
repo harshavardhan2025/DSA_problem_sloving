@@ -6,7 +6,7 @@ public:
             if (nums[i] <= nums[i + 1]) {
                 count++;
             } else if (b == -1) {
-                b = i + 1;              // fixed index: i + 1 was modified
+                b = i + 1;              
                 carry = nums[i + 1];
                 nums[i + 1] = nums[i];
                 count++;
@@ -14,7 +14,7 @@ public:
                 max1 = max(max1, count + 1);
                 count = 0;
                 nums[b] = carry;
-                i = b - 1;              // restart right at index b (loop does i++)
+                i = b - 1;              
                 b = -1;
             }
         }
