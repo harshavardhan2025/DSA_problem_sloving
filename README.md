@@ -18,6 +18,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -120,6 +121,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1137-n-th-tribonacci-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Manacher
 |  |
 | ------- |
