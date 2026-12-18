@@ -1,9 +1,15 @@
 # Write your MySQL query statement below
-select d.name as Department , e.name as Employee, e.salary as Salary 
-from Employee e join Department d on e.departmentId = d.id
-Where (
-    select count(distinct e1.salary)
-    from Employee e1
-    where e1.departmentId = e.departmentId
-    and e1.salary > e.salary
-) < 3;
+with ranks as(
+    select 
+        d.name AS Department,
+        e.name AS Employee,
+        e.salary AS Salary,
+        dense_rank() over( 
+            partition by e.departmentId
+            order by e.salary desc
+        ) as Salary_Rank
+        from Employee e
+        join Department d on e.departmentId = d.id
+)
+
+select Department,Employee,Salary from ranks where  Salary_Rank <= 3;
