@@ -205,6 +205,7 @@
 | [0620-not-boring-movies](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0620-not-boring-movies) |
 | [1045-customers-who-bought-all-products](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1045-customers-who-bought-all-products) |
 | [1068-product-sales-analysis-i](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1068-product-sales-analysis-i) |
+| [1341-movie-rating](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1341-movie-rating) |
 | [1527-patients-with-a-condition](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1527-patients-with-a-condition) |
 | [1757-recyclable-and-low-fat-products](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
