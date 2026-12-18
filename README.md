@@ -199,6 +199,7 @@
 ## Database
 |  |
 | ------- |
+| [0178-rank-scores](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0180-consecutive-numbers) |
 | [0182-duplicate-emails](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0182-duplicate-emails) |
 | [0185-department-top-three-salaries](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0185-department-top-three-salaries) |
