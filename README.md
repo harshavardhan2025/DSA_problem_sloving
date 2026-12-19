@@ -203,6 +203,7 @@
 | [0178-rank-scores](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0180-consecutive-numbers) |
 | [0182-duplicate-emails](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0182-duplicate-emails) |
+| [0184-department-highest-salary](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0185-department-top-three-salaries) |
 | [0262-trips-and-users](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0262-trips-and-users) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0570-managers-with-at-least-5-direct-reports) |
