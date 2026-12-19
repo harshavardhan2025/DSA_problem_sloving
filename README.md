@@ -8,6 +8,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0198-house-robber](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0213-house-robber-ii) |
+| [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0746-min-cost-climbing-stairs) |
 | [1267-count-servers-that-communicate](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1267-count-servers-that-communicate) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1357-apply-discount-every-n-orders) |
@@ -24,6 +25,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0004-median-of-two-sorted-arrays) |
+| [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
@@ -41,6 +43,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -52,6 +55,7 @@
 | [0061-rotate-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0086-partition-list) |
+| [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -113,6 +117,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -221,4 +226,8 @@
 | [1341-movie-rating](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1341-movie-rating) |
 | [1527-patients-with-a-condition](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1527-patients-with-a-condition) |
 | [1757-recyclable-and-low-fat-products](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1757-recyclable-and-low-fat-products) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 <!---LeetCode Topics End-->
