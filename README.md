@@ -226,6 +226,7 @@
 | [1164-product-price-at-a-given-date](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1164-product-price-at-a-given-date) |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1341-movie-rating](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1341-movie-rating) |
+| [1517-find-users-with-valid-e-mails](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1527-patients-with-a-condition) |
 | [1757-recyclable-and-low-fat-products](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1757-recyclable-and-low-fat-products) |
 ## Heap (Priority Queue)
