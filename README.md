@@ -215,6 +215,7 @@
 | [0182-duplicate-emails](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0182-duplicate-emails) |
 | [0184-department-highest-salary](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0185-department-top-three-salaries) |
+| [0196-delete-duplicate-emails](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0196-delete-duplicate-emails) |
 | [0262-trips-and-users](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0262-trips-and-users) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0584-find-customer-referee](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0584-find-customer-referee) |
