@@ -19,6 +19,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2295-replace-elements-in-an-array) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -73,6 +74,7 @@
 | [1137-n-th-tribonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1137-n-th-tribonacci-number) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1922-count-good-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1922-count-good-numbers) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
