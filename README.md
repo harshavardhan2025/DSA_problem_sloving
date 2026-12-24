@@ -71,6 +71,7 @@
 | [0002-add-two-numbers](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0509-fibonacci-number) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1137-n-th-tribonacci-number](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1137-n-th-tribonacci-number) |
@@ -246,4 +247,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
