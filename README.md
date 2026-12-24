@@ -8,6 +8,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0198-house-robber](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0213-house-robber-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0746-min-cost-climbing-stairs) |
 | [1267-count-servers-that-communicate](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1267-count-servers-that-communicate) |
@@ -125,6 +126,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 ## Dynamic Programming
 |  |
