@@ -1,14 +1,6 @@
 class Solution {
 public:
-    // int fun(unordered_map<char,int> mp){
-
-    //     int max1 = 0;
-    //     for(auto &a : mp){
-    //         max1 = max(max1,a.second);
-    //     }
-
-    //     return max1;
-    // }
+   
     int characterReplacement(string s, int k) {
         unordered_map<char,int> mp;
         int a=0;
