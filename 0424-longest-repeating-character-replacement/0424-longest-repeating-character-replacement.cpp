@@ -1,37 +1,37 @@
 class Solution {
 public:
-    int fun(unordered_map<char,int> mp){
+    // int fun(unordered_map<char,int> mp){
 
-        int max1 = 0;
-        for(auto &a : mp){
-            max1 = max(max1,a.second);
-        }
+    //     int max1 = 0;
+    //     for(auto &a : mp){
+    //         max1 = max(max1,a.second);
+    //     }
 
-        return max1;
-    }
+    //     return max1;
+    // }
     int characterReplacement(string s, int k) {
         unordered_map<char,int> mp;
         int a=0;
+
         int max1 = 0;
+        int ans= 0;
         for(int i=0;i<s.length();i++){
            
            mp[s[i]]++;
 
-           int m = fun(mp);
+           max1 = max(max1,mp[s[i]]);
 
-           while((i-a+1-m) > k){
-                mp[s[a]]--;
-                a++;
+           int c =  i - a + 1 - max1;
 
-                if(mp[s[a]]==0){
-                    mp.erase(s[a]);
-                }
-
-                m = fun(mp);
+           if(c>k){
+            mp[s[a]]--;
+            a++;
            }
-           max1 = max(max1,i-a + 1);
+           ans = max(ans,i - a +1);
+
+           
         }
 
-        return max1;
+        return ans;
     }
 };
