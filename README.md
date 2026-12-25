@@ -23,6 +23,7 @@
 | [2256-minimum-average-difference](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2295-replace-elements-in-an-array) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2348-number-of-zero-filled-subarrays) |
+| [2592-maximize-greatness-of-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2592-maximize-greatness-of-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -53,6 +54,7 @@
 | [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2592-maximize-greatness-of-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2592-maximize-greatness-of-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
@@ -68,6 +70,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2592-maximize-greatness-of-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2592-maximize-greatness-of-an-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
@@ -203,6 +206,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2592-maximize-greatness-of-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2592-maximize-greatness-of-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
