@@ -2,32 +2,16 @@ class Solution {
 public:
     int maxLevel(int x, int fastRate, int slowRate, int t) {
         
-        while(t>0){
-            
-             if(x>100){
-            return 100;
-        }
+       while(x<100){
 
-            if(x>=70 ){
-                if(t<slowRate){
-                    return x;
-                }
-                t-= slowRate;
-                x++;
-            }
-            else{
-                if(t<fastRate){
-                    return x;
-                }
-                t-=fastRate;
-                x++;
-            }
+        int cost = (x<70) ? fastRate : slowRate;
+        if(cost>t){
+            break;
         }
+        t-=cost;
+        x++;
+       }
 
-        if(x>100){
-            return 100;
-        }
-
-        return x;
+       return x;
     }
 };
