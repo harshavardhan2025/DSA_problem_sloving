@@ -90,6 +90,7 @@
 | [2348-number-of-zero-filled-subarrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -132,6 +133,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -194,6 +196,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
