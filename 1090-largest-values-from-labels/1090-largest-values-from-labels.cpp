@@ -8,7 +8,7 @@ public:
       
         sort(v.begin(), v.end(), greater<>());
         int n = values.size();
-        vector<int> arr(100000,0);
+        unordered_map<int,int> arr;
         int i=0;
         int sum=0;
         while(numWanted>0 && i<n){
