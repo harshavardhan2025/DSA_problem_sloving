@@ -28,6 +28,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -220,6 +221,7 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Pigeonhole Principle
 |  |
 | ------- |
