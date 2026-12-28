@@ -12,6 +12,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0746-min-cost-climbing-stairs) |
+| [1090-largest-values-from-labels](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1090-largest-values-from-labels) |
 | [1267-count-servers-that-communicate](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1267-count-servers-that-communicate) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -48,6 +49,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0424-longest-repeating-character-replacement) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1090-largest-values-from-labels](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1090-largest-values-from-labels) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -56,6 +58,7 @@
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0658-find-k-closest-elements) |
+| [1090-largest-values-from-labels](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1090-largest-values-from-labels) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2592-maximize-greatness-of-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2592-maximize-greatness-of-an-array) |
@@ -121,6 +124,7 @@
 ## Counting
 |  |
 | ------- |
+| [1090-largest-values-from-labels](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1090-largest-values-from-labels) |
 | [1267-count-servers-that-communicate](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1267-count-servers-that-communicate) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -215,6 +219,7 @@
 ## Greedy
 |  |
 | ------- |
+| [1090-largest-values-from-labels](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1090-largest-values-from-labels) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2592-maximize-greatness-of-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2592-maximize-greatness-of-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
