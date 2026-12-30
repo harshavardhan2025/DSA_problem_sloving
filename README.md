@@ -305,4 +305,12 @@
 |  |
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+## Backtracking
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0052-n-queens-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
