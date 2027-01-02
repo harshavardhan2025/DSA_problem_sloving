@@ -53,6 +53,7 @@
 | [1015-smallest-integer-divisible-by-k](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1090-largest-values-from-labels](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1090-largest-values-from-labels) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -137,6 +138,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0005-longest-palindromic-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/0424-longest-repeating-character-replacement) |
+| [1796-second-largest-digit-in-a-string](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshavardhan2025/DSA_problem_sloving/tree/master/2053-kth-distinct-string-in-an-array) |
